@@ -1,4 +1,4 @@
-# Harshada Kamble — Modern Developer Portfolio
+# Harshada Kamble — Developer Portfolio
 
 Responsive static portfolio using HTML5, CSS3, Bootstrap 5 and JavaScript.
 
