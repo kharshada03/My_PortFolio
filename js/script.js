@@ -8,12 +8,7 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   // Typing Animation
-  var roles = [
-    "PHP Laravel Developer",
-    "Backend Developer",
-    "Web Developer",
-    "REST API Developer",
-  ];
+  var roles = ["PHP Laravel Developer", "Backend Developer", "Web Developer"];
 
   var roleIndex = 0;
   var charIndex = 0;
